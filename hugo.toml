@@ -5,3 +5,15 @@ theme = 'PaperMod'
 
 [params.assets]
 disableFingerprinting = true
+
+[menu]
+  [[menu.main]]
+    identifier = "apie"
+    name = "Apie mane"
+    url = "/apie/"
+    weight = 10
+  [[menu.main]]
+    identifier = "irasai"
+    name = "Įrašai"
+    url = "/posts/"
+    weight = 20
