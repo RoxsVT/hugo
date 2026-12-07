@@ -5,11 +5,9 @@ draft: false
 ---
 
 Tai mano pirmas įrašas, sukurtas su Hugo.
-!\[Mano nuotrauka](/images/TR.png)
+
+![Mano nuotrauka](/images/TR.png)
 
 ```python
-
 print("Labas, Hugo!")
-
 ```
-
