@@ -1,0 +1,4 @@
+baseURL = 'https://roxsvt.github.io/'
+languageCode = 'lt'
+title = 'Tadas Rokas Gečas'
+theme = 'PaperMod'
